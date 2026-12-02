@@ -35,7 +35,8 @@ RUN npm ci --omit=dev && npm cache clean --force
 
 # Copy built application from builder stage
 COPY --from=builder /bot/build /bot/build
-
+ # Copy configuration
+COPY ./config /bot/config
 # Set NODE_ENV to production
 ENV NODE_ENV=production
 
