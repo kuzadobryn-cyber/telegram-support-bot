@@ -1,9 +1,9 @@
 # bot settings
 bot_token: 'YOUR_BOT_TOKEN' # support bot token
-staffchat_id: 'SUPERGROUP_CHAT_ID' # eg. -1005602040185
+staffchat_id: '-1005602040185'
 staffchat_type: 'telegram'
 staffchat_parse_mode: 'MarkdownV2'
-owner_id:8018680463
+owner_id: 8018680463
 
 spam_cant_msg: 5 # messages a user may send within spam_time before getting the blockedSpam reply (default 5)
 spam_time: 300000 # time window in milliseconds, as a plain number (not 5 * 60 * 1000); default 300000 = 5 minutes
