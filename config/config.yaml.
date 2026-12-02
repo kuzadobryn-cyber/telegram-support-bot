@@ -1,5 +1,5 @@
 # bot settings
-bot_token: 'YOUR_BOT_TOKEN' # support bot token
+bot_token: '9137369400:AAF9QJM2sONC9eFhSA8g1M4sM3cwte58u5c' # support bot token
 staffchat_id: '-1005602040185'
 staffchat_type: 'telegram'
 staffchat_parse_mode: 'MarkdownV2'
